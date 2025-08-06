@@ -140,7 +140,8 @@ class Clown extends Bunny {
     }
 
     public void doMagic() {
-        System.out.println("Clown performs a magic trick!\nEveryone shocked");
+        System.out.println("Clown performs a magic tricks");
+    
     }
 }
 
